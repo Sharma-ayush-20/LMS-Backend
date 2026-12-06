@@ -240,5 +240,5 @@ Use the **Authorize** button to test protected routes by pasting a valid Bearer 
 ## 👨‍💻 Author
 
 - **Ayush** — Full Stack / Backend Engineer
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/ayushsharma-dev)
-- GitHub: [@your-username](https://github.com/Sharma-ayush-20)
+- LinkedIn: [Ayush Sharma](https://linkedin.com/in/ayushsharma-dev)
+- GitHub: [Ayush Sharma](https://github.com/Sharma-ayush-20)
